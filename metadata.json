@@ -1,0 +1,6 @@
+{
+  "name": "MeteoClar — Prognoză Meteo",
+  "description": "Aplicație web React pentru monitorizarea vremii în timp real, cu routare dinamică, management de stare și integrare API meteorologic live.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
